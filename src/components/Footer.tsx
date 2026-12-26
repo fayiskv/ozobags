@@ -30,7 +30,7 @@ export const Footer = () => {
               <li><a href="#home" className="hover:text-accent transition-colors">Home</a></li>
               <li><a href="#corporate-gifting" className="hover:text-accent transition-colors">Corporate Gifting</a></li>
               <li><a href="#manufacturing" className="hover:text-accent transition-colors">Manufacturing</a></li>
-              <li><a href="#products" className="hover:text-accent transition-colors">Products</a></li>
+              <li><a href="https://ozobag.com/" className="hover:text-accent transition-colors">Shop Single Bags</a></li>
               <li><a href="#clients" className="hover:text-accent transition-colors">Our Clients</a></li>
               <li><a href="#contact" className="hover:text-accent transition-colors">Contact</a></li>
             </ul>
